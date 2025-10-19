@@ -1,0 +1,119 @@
+.configuration-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+}
+
+.configuration-panel.empty {
+  justify-content: center;
+  align-items: center;
+}
+
+.empty-state {
+  text-align: center;
+  color: #9ca3af;
+  padding: 2rem;
+}
+
+.empty-state h3 {
+  margin: 1rem 0 0.5rem;
+  color: #6b7280;
+}
+
+.empty-state p {
+  font-size: 0.9rem;
+}
+
+.panel-header {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel-header h3 {
+  font-size: 1.1rem;
+  color: #1f2937;
+}
+
+.component-type {
+  background: #e5e7eb;
+  color: #6b7280;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.panel-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.config-section {
+  margin-bottom: 1.5rem;
+}
+
+.config-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.config-section input[type="text"],
+.config-section input[type="number"],
+.config-section select,
+.config-section textarea {
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.config-section input:focus,
+.config-section select:focus,
+.config-section textarea:focus {
+  border-color: #667eea;
+}
+
+.config-section input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.5rem;
+}
+
+.config-section input[type="range"] {
+  width: 100%;
+}
+
+.config-section textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.btn-reset {
+  width: 100%;
+  padding: 0.6rem;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-reset:hover {
+  background: #dc2626;
+}
+
+

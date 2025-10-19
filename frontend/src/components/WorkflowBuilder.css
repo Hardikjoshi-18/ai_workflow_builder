@@ -1,0 +1,277 @@
+.workflow-builder {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: #f5f5f5;
+  overflow: hidden;
+}
+
+/* Sidebars */
+.sidebar-left,
+.sidebar-right {
+  width: 300px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+/* Canvas Container */
+.canvas-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+.canvas-header {
+  background: white;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  z-index: 5;
+}
+
+.workflow-info {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 300px;
+}
+
+.workflow-name-input,
+.workflow-desc-input {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.3s;
+  background: white;
+}
+
+.workflow-name-input {
+  flex: 1;
+  font-weight: 600;
+  min-width: 150px;
+}
+
+.workflow-desc-input {
+  flex: 2;
+  min-width: 200px;
+}
+
+.workflow-name-input:focus,
+.workflow-desc-input:focus {
+  border-color: #667eea;
+}
+
+.canvas-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: #667eea;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #5a6fd6;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.btn-secondary:hover {
+  background: #d1d5db;
+}
+
+.btn-success {
+  background: #34d399;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #2fb344;
+}
+
+/* React Flow Container */
+.react-flow-container {
+  flex: 1;
+  width: 100%;
+  height: calc(100vh - 80px);
+  background: #f8fafc;
+}
+
+/* Component Library */
+.component-library {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.component-library h3 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.1rem;
+}
+
+.component-search {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.component-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.component-item {
+  padding: 0.75rem;
+  background: #f3f4f6;
+  border-radius: 6px;
+  cursor: move;
+  transition: all 0.3s;
+  user-select: none;
+}
+
+.component-item:hover {
+  background: #e5e7eb;
+  transform: translateY(-1px);
+}
+
+/* Configuration Panel */
+.configuration-panel {
+  padding: 1rem;
+}
+
+.configuration-panel h3 {
+  margin: 0 0 1rem 0;
+  color: #1f2937;
+  font-size: 1.1rem;
+}
+
+.config-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.config-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.config-field label {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.config-field input,
+.config-field select,
+.config-field textarea {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.config-field input:focus,
+.config-field select:focus,
+.config-field textarea:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+.btn-primary:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background: #10b981;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #059669;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.btn-secondary:hover {
+  background: #d1d5db;
+}
+
+.react-flow-container {
+  flex: 1;
+  background: #fafafa;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .sidebar-left,
+  .sidebar-right {
+    width: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .workflow-builder {
+    flex-direction: column;
+  }
+  
+  .sidebar-left,
+  .sidebar-right {
+    width: 100%;
+    height: 200px;
+    position: absolute;
+    z-index: 100;
+  }
+  
+  .canvas-actions {
+    width: 100%;
+  }
+  
+  .btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+
